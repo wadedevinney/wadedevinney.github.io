@@ -1,0 +1,53 @@
+body {
+    font-family: "Urbanist", sans-serif;
+    font-weight: 400;
+}
+
+h1 {
+    font-family: "Press Start 2P", sans-serif;
+    font-weight: 400;
+    font-size: 5.5em;
+}
+
+header {
+    text-align: center;
+}
+
+header h2 {
+    font-size: 1.5em;
+}
+
+.lede {
+    text-align: center;
+    font-weight: 500;
+    margin: 1.5em 0 1.5em 0;
+    font-size: 1.25em;
+    font-style: italic;
+    background-color: lightgray;
+}
+
+img {
+    align-self: center;
+    width: 100%;
+    padding-bottom: 1.5em;
+}
+
+h3 {
+    font-family: "Press Start 2P", sans-serif;
+    font-size: 1.5em;
+    margin-bottom: 0.75em;
+}
+
+section {
+    padding: 0.75em 0 0.75em 0;
+}
+
+.carousel-caption {
+    top: 50%;
+    bottom: auto;
+    transform: translateY(-50%);
+}
+
+.cc_img {
+    width: 25%;
+}

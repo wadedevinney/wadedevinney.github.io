@@ -89,3 +89,9 @@ footer {
 footer a {
     color: #C5271D;
 }
+
+@media (max-width: 767px) {
+    .container {
+        width: 95%;
+    }
+}
